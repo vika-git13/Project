@@ -1,0 +1,112 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: #e8f9ff;
+  color:#012657;
+}
+
+header, footer {
+  background: #bdebfc;
+  padding: 3px;
+  text-align: center;
+}
+
+header {
+  display: flex;
+  justify-content: space-between; /* элементы разнести: левый — влево, правый — вправо */
+  align-items: center;
+}
+
+footer a {
+    text-decoration: none;
+    color: #012657;
+}
+
+footer a:hover {
+  color: #2ddc01;              /* меняет цвет при наведении */
+}
+
+h1 {
+  text-align: center;
+  margin-top: 20px;
+}
+
+h2 {
+  text-align: center;
+}
+
+h1.name {
+    font-family: "Sofia", sans-serif;
+    font-size: 40px;
+    text-shadow: 2px 2px 5px green;
+    text-align: center;
+}
+
+.lang-switch a {
+  text-decoration: none;
+  margin: 0 5px;               /* одинаковый отступ справа и слева */
+  color: #012657;
+  transition: color 0.3s ease; /* плавный переход цвета при наведении */
+}
+
+.lang-switch a:hover {
+  color: #2ddc01;              /* меняет цвет при наведении */
+}
+
+nav.page a {
+  margin: 0 5px;
+  text-decoration: none;
+  color: #012657;
+  transition: color 0.3s ease;
+}
+
+nav.page a:hover {
+  color: #2ddc01;
+}
+
+.foto{
+  width: 100%;       /* фото занимает всю ширину блока */
+  max-width: 300px;  /* но не больше 300px */
+  height: auto;
+  display: block;      /* переводим <img> в блочный элемент */
+  margin: 0 auto;      /* авто-отступы слева и справа → центрирует */
+  border-radius: 50%;   /* скругление углов: 50% делает картинку круглой */
+  object-fit: cover;    /* обрезает фото так, чтобы оно заполнило область без искажений */
+  border: 3px solid #012657;
+}
+
+p.skills{
+    font-weight: bold;
+    text-align: center;
+}
+
+p.lang{
+    font-style: italic;
+    font-weight: bold;
+    text-align: center;
+}
+
+.data {
+  font-size: 16px;
+  color: #555;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+main div {
+  background: #ffffff;
+  border: 2px solid #bdebfc;
+  border-left: 5px solid #2ddc01;
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin: 15px auto;
+  max-width: 800px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+main div:hover {
+  transform: translateY(-10px); /* карточка чуть поднимается при наведении */
+}
